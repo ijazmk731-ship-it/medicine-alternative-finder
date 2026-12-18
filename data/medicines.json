@@ -1,0 +1,972 @@
+[
+  {
+    "id": 1,
+    "brand": "Panadol",
+    "company": "GSK Pakistan",
+    "salt": "Paracetamol",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 76
+  },
+  {
+    "id": 2,
+    "brand": "Febrol",
+    "company": "Barrett Hodgson",
+    "salt": "Paracetamol",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 58
+  },
+  {
+    "id": 3,
+    "brand": "Disprol",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Paracetamol",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 52
+  },
+  {
+    "id": 4,
+    "brand": "Paracetamol Sami",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Paracetamol",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 100,
+    "price": 210
+  },
+  {
+    "id": 5,
+    "brand": "Dolomed",
+    "company": "Medipak Limited",
+    "salt": "Paracetamol",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 46
+  },
+  {
+    "id": 6,
+    "brand": "Calpol",
+    "company": "GSK Pakistan",
+    "salt": "Paracetamol",
+    "strength": "120mg/5ml",
+    "form": "Syrup",
+    "packSize": 1,
+    "price": 135
+  },
+  {
+    "id": 7,
+    "brand": "Panadol Children",
+    "company": "GSK Pakistan",
+    "salt": "Paracetamol",
+    "strength": "120mg/5ml",
+    "form": "Syrup",
+    "packSize": 1,
+    "price": 145
+  },
+  {
+    "id": 8,
+    "brand": "Febrol Syrup",
+    "company": "Barrett Hodgson",
+    "salt": "Paracetamol",
+    "strength": "120mg/5ml",
+    "form": "Syrup",
+    "packSize": 1,
+    "price": 98
+  },
+  {
+    "id": 9,
+    "brand": "Brufen",
+    "company": "Abbott Pakistan",
+    "salt": "Ibuprofen",
+    "strength": "400mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 195
+  },
+  {
+    "id": 10,
+    "brand": "Dolofen",
+    "company": "Efroze Chemical",
+    "salt": "Ibuprofen",
+    "strength": "400mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 138
+  },
+  {
+    "id": 11,
+    "brand": "Ibufen",
+    "company": "Highnoon Laboratories",
+    "salt": "Ibuprofen",
+    "strength": "400mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 84
+  },
+  {
+    "id": 12,
+    "brand": "Actifen",
+    "company": "Platinum Pharmaceuticals",
+    "salt": "Ibuprofen",
+    "strength": "400mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 114
+  },
+  {
+    "id": 13,
+    "brand": "Brufen Suspension",
+    "company": "Abbott Pakistan",
+    "salt": "Ibuprofen",
+    "strength": "100mg/5ml",
+    "form": "Syrup",
+    "packSize": 1,
+    "price": 150
+  },
+  {
+    "id": 14,
+    "brand": "Ibufen Syrup",
+    "company": "Highnoon Laboratories",
+    "salt": "Ibuprofen",
+    "strength": "100mg/5ml",
+    "form": "Syrup",
+    "packSize": 1,
+    "price": 110
+  },
+  {
+    "id": 15,
+    "brand": "Profen Syrup",
+    "company": "Brookes Pharma",
+    "salt": "Ibuprofen",
+    "strength": "100mg/5ml",
+    "form": "Syrup",
+    "packSize": 1,
+    "price": 95
+  },
+  {
+    "id": 16,
+    "brand": "Voltral",
+    "company": "Novartis Pakistan",
+    "salt": "Diclofenac",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 280
+  },
+  {
+    "id": 17,
+    "brand": "Voren",
+    "company": "Asian Continental",
+    "salt": "Diclofenac",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 190
+  },
+  {
+    "id": 18,
+    "brand": "Dicloran",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Diclofenac",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 145
+  },
+  {
+    "id": 19,
+    "brand": "Artifen",
+    "company": "Abbott Pakistan",
+    "salt": "Diclofenac",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 165
+  },
+  {
+    "id": 20,
+    "brand": "Voltral Injection",
+    "company": "Novartis Pakistan",
+    "salt": "Diclofenac",
+    "strength": "75mg/3ml",
+    "form": "Injection",
+    "packSize": 5,
+    "price": 475
+  },
+  {
+    "id": 21,
+    "brand": "Voren Injection",
+    "company": "Asian Continental",
+    "salt": "Diclofenac",
+    "strength": "75mg/3ml",
+    "form": "Injection",
+    "packSize": 5,
+    "price": 325
+  },
+  {
+    "id": 22,
+    "brand": "Dicloran Injection",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Diclofenac",
+    "strength": "75mg/3ml",
+    "form": "Injection",
+    "packSize": 5,
+    "price": 260
+  },
+  {
+    "id": 23,
+    "brand": "Amoxil",
+    "company": "GSK Pakistan",
+    "salt": "Amoxicillin",
+    "strength": "500mg",
+    "form": "Capsule",
+    "packSize": 20,
+    "price": 460
+  },
+  {
+    "id": 24,
+    "brand": "Wymox",
+    "company": "Pfizer Pakistan",
+    "salt": "Amoxicillin",
+    "strength": "500mg",
+    "form": "Capsule",
+    "packSize": 20,
+    "price": 390
+  },
+  {
+    "id": 25,
+    "brand": "Moxilin",
+    "company": "Ferozsons Labs",
+    "salt": "Amoxicillin",
+    "strength": "500mg",
+    "form": "Capsule",
+    "packSize": 12,
+    "price": 192
+  },
+  {
+    "id": 26,
+    "brand": "Amoxigen",
+    "company": "Bosch Pharmaceuticals",
+    "salt": "Amoxicillin",
+    "strength": "500mg",
+    "form": "Capsule",
+    "packSize": 20,
+    "price": 280
+  },
+  {
+    "id": 27,
+    "brand": "Hiconcil",
+    "company": "Bristol Myers",
+    "salt": "Amoxicillin",
+    "strength": "500mg",
+    "form": "Capsule",
+    "packSize": 12,
+    "price": 216
+  },
+  {
+    "id": 28,
+    "brand": "Zithromax",
+    "company": "Pfizer Pakistan",
+    "salt": "Azithromycin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 780
+  },
+  {
+    "id": 29,
+    "brand": "Azomax",
+    "company": "Sandoz Pakistan",
+    "salt": "Azithromycin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 540
+  },
+  {
+    "id": 30,
+    "brand": "Azitma",
+    "company": "Getz Pharma",
+    "salt": "Azithromycin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 450
+  },
+  {
+    "id": 31,
+    "brand": "Zetro",
+    "company": "Hilton Pharma",
+    "salt": "Azithromycin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 390
+  },
+  {
+    "id": 32,
+    "brand": "Macrozid",
+    "company": "Highnoon Laboratories",
+    "salt": "Azithromycin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 360
+  },
+  {
+    "id": 33,
+    "brand": "Ciproxin",
+    "company": "Bayer Pakistan",
+    "salt": "Ciprofloxacin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 620
+  },
+  {
+    "id": 34,
+    "brand": "Novidat",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Ciprofloxacin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 390
+  },
+  {
+    "id": 35,
+    "brand": "Cipesta",
+    "company": "Getz Pharma",
+    "salt": "Ciprofloxacin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 340
+  },
+  {
+    "id": 36,
+    "brand": "Mercip",
+    "company": "Martin Dow",
+    "salt": "Ciprofloxacin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 295
+  },
+  {
+    "id": 37,
+    "brand": "Ciprolet",
+    "company": "Dr. Reddy's",
+    "salt": "Ciprofloxacin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 265
+  },
+  {
+    "id": 38,
+    "brand": "Losec",
+    "company": "AstraZeneca",
+    "salt": "Omeprazole",
+    "strength": "20mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 490
+  },
+  {
+    "id": 39,
+    "brand": "Risek",
+    "company": "Getz Pharma",
+    "salt": "Omeprazole",
+    "strength": "20mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 336
+  },
+  {
+    "id": 40,
+    "brand": "Omega",
+    "company": "Ferozsons Labs",
+    "salt": "Omeprazole",
+    "strength": "20mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 252
+  },
+  {
+    "id": 41,
+    "brand": "Omezol",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Omeprazole",
+    "strength": "20mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 224
+  },
+  {
+    "id": 42,
+    "brand": "Ulcerex",
+    "company": "CCL Pharmaceuticals",
+    "salt": "Omeprazole",
+    "strength": "20mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 196
+  },
+  {
+    "id": 43,
+    "brand": "Nexium",
+    "company": "AstraZeneca",
+    "salt": "Esomeprazole",
+    "strength": "40mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 770
+  },
+  {
+    "id": 44,
+    "brand": "Nexum",
+    "company": "Getz Pharma",
+    "salt": "Esomeprazole",
+    "strength": "40mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 490
+  },
+  {
+    "id": 45,
+    "brand": "Esso",
+    "company": "Ferozsons Labs",
+    "salt": "Esomeprazole",
+    "strength": "40mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 392
+  },
+  {
+    "id": 46,
+    "brand": "Esomac",
+    "company": "Hilton Pharma",
+    "salt": "Esomeprazole",
+    "strength": "40mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 350
+  },
+  {
+    "id": 47,
+    "brand": "Esonorm",
+    "company": "Highnoon Laboratories",
+    "salt": "Esomeprazole",
+    "strength": "40mg",
+    "form": "Capsule",
+    "packSize": 14,
+    "price": 308
+  },
+  {
+    "id": 48,
+    "brand": "Zyrtec",
+    "company": "GSK Pakistan",
+    "salt": "Cetirizine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 165
+  },
+  {
+    "id": 49,
+    "brand": "Rigix",
+    "company": "AGP Limited",
+    "salt": "Cetirizine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 120
+  },
+  {
+    "id": 50,
+    "brand": "Sedil",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Cetirizine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 85
+  },
+  {
+    "id": 51,
+    "brand": "Cetrine",
+    "company": "Martin Dow",
+    "salt": "Cetirizine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 75
+  },
+  {
+    "id": 52,
+    "brand": "Alerid",
+    "company": "Cipla",
+    "salt": "Cetirizine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 65
+  },
+  {
+    "id": 53,
+    "brand": "Claritine",
+    "company": "Bayer Pakistan",
+    "salt": "Loratadine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 240
+  },
+  {
+    "id": 54,
+    "brand": "Softin",
+    "company": "Getz Pharma",
+    "salt": "Loratadine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 150
+  },
+  {
+    "id": 55,
+    "brand": "Lorin",
+    "company": "Hilton Pharma",
+    "salt": "Loratadine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 115
+  },
+  {
+    "id": 56,
+    "brand": "Lortin",
+    "company": "Platinum Pharmaceuticals",
+    "salt": "Loratadine",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 90
+  },
+  {
+    "id": 57,
+    "brand": "Glucophage",
+    "company": "Martin Dow",
+    "salt": "Metformin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 50,
+    "price": 250
+  },
+  {
+    "id": 58,
+    "brand": "Neodipar",
+    "company": "Sanofi Pakistan",
+    "salt": "Metformin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 135
+  },
+  {
+    "id": 59,
+    "brand": "Metphage",
+    "company": "PharmEvo",
+    "salt": "Metformin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 108
+  },
+  {
+    "id": 60,
+    "brand": "Diabetmin",
+    "company": "Highnoon Laboratories",
+    "salt": "Metformin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 96
+  },
+  {
+    "id": 61,
+    "brand": "Glucored",
+    "company": "Searle Pakistan",
+    "salt": "Metformin",
+    "strength": "500mg",
+    "form": "Tablet",
+    "packSize": 50,
+    "price": 150
+  },
+  {
+    "id": 62,
+    "brand": "Norvasc",
+    "company": "Pfizer Pakistan",
+    "salt": "Amlodipine",
+    "strength": "5mg",
+    "form": "Tablet",
+    "packSize": 30,
+    "price": 510
+  },
+  {
+    "id": 63,
+    "brand": "Sofvasc",
+    "company": "Searle Pakistan",
+    "salt": "Amlodipine",
+    "strength": "5mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 240
+  },
+  {
+    "id": 64,
+    "brand": "Amdocal",
+    "company": "Getz Pharma",
+    "salt": "Amlodipine",
+    "strength": "5mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 190
+  },
+  {
+    "id": 65,
+    "brand": "Amlocard",
+    "company": "Hilton Pharma",
+    "salt": "Amlodipine",
+    "strength": "5mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 160
+  },
+  {
+    "id": 66,
+    "brand": "Amlovin",
+    "company": "Bosch Pharmaceuticals",
+    "salt": "Amlodipine",
+    "strength": "5mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 140
+  },
+  {
+    "id": 67,
+    "brand": "Cozaar",
+    "company": "MSD Pakistan",
+    "salt": "Losartan",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 14,
+    "price": 560
+  },
+  {
+    "id": 68,
+    "brand": "Eziday",
+    "company": "Getz Pharma",
+    "salt": "Losartan",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 460
+  },
+  {
+    "id": 69,
+    "brand": "Losar",
+    "company": "PharmEvo",
+    "salt": "Losartan",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 380
+  },
+  {
+    "id": 70,
+    "brand": "Tansin",
+    "company": "Highnoon Laboratories",
+    "salt": "Losartan",
+    "strength": "50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 320
+  },
+  {
+    "id": 71,
+    "brand": "Lipitor",
+    "company": "Pfizer Pakistan",
+    "salt": "Atorvastatin",
+    "strength": "20mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 520
+  },
+  {
+    "id": 72,
+    "brand": "Lipiget",
+    "company": "Getz Pharma",
+    "salt": "Atorvastatin",
+    "strength": "20mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 310
+  },
+  {
+    "id": 73,
+    "brand": "Atorva",
+    "company": "PharmEvo",
+    "salt": "Atorvastatin",
+    "strength": "20mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 260
+  },
+  {
+    "id": 74,
+    "brand": "Vastor",
+    "company": "CCL Pharmaceuticals",
+    "salt": "Atorvastatin",
+    "strength": "20mg",
+    "form": "Tablet",
+    "packSize": 10,
+    "price": 220
+  },
+  {
+    "id": 75,
+    "brand": "Singulair",
+    "company": "MSD Pakistan",
+    "salt": "Montelukast",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 14,
+    "price": 770
+  },
+  {
+    "id": 76,
+    "brand": "Montiget",
+    "company": "Getz Pharma",
+    "salt": "Montelukast",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 14,
+    "price": 462
+  },
+  {
+    "id": 77,
+    "brand": "Myteka",
+    "company": "Hilton Pharma",
+    "salt": "Montelukast",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 14,
+    "price": 392
+  },
+  {
+    "id": 78,
+    "brand": "Airest",
+    "company": "Highnoon Laboratories",
+    "salt": "Montelukast",
+    "strength": "10mg",
+    "form": "Tablet",
+    "packSize": 14,
+    "price": 336
+  },
+  {
+    "id": 79,
+    "brand": "Nimkol",
+    "company": "Searle Pakistan",
+    "salt": "ORS",
+    "strength": "20.5g",
+    "form": "Sachet",
+    "packSize": 10,
+    "price": 260
+  },
+  {
+    "id": 80,
+    "brand": "Peditral",
+    "company": "Searle Pakistan",
+    "salt": "ORS",
+    "strength": "20.5g",
+    "form": "Sachet",
+    "packSize": 10,
+    "price": 240
+  },
+  {
+    "id": 81,
+    "brand": "Oresol",
+    "company": "Nabiqasim Industries",
+    "salt": "ORS",
+    "strength": "20.5g",
+    "form": "Sachet",
+    "packSize": 10,
+    "price": 190
+  },
+  {
+    "id": 82,
+    "brand": "ORS WHO Standard",
+    "company": "Efroze Chemical",
+    "salt": "ORS",
+    "strength": "20.5g",
+    "form": "Sachet",
+    "packSize": 10,
+    "price": 150
+  },
+  {
+    "id": 83,
+    "brand": "Sunny D",
+    "company": "PharmEvo",
+    "salt": "Vitamin D3",
+    "strength": "200000 IU",
+    "form": "Capsule",
+    "packSize": 4,
+    "price": 520
+  },
+  {
+    "id": 84,
+    "brand": "Osso-D",
+    "company": "AGP Limited",
+    "salt": "Vitamin D3",
+    "strength": "200000 IU",
+    "form": "Capsule",
+    "packSize": 4,
+    "price": 420
+  },
+  {
+    "id": 85,
+    "brand": "D-Max",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Vitamin D3",
+    "strength": "200000 IU",
+    "form": "Capsule",
+    "packSize": 4,
+    "price": 360
+  },
+  {
+    "id": 86,
+    "brand": "Sunny D Drops",
+    "company": "PharmEvo",
+    "salt": "Vitamin D3",
+    "strength": "400 IU/drop",
+    "form": "Drops",
+    "packSize": 1,
+    "price": 390
+  },
+  {
+    "id": 87,
+    "brand": "Vidrop Drops",
+    "company": "Martin Dow",
+    "salt": "Vitamin D3",
+    "strength": "400 IU/drop",
+    "form": "Drops",
+    "packSize": 1,
+    "price": 310
+  },
+  {
+    "id": 88,
+    "brand": "D-Care Drops",
+    "company": "Hilton Pharma",
+    "salt": "Vitamin D3",
+    "strength": "400 IU/drop",
+    "form": "Drops",
+    "packSize": 1,
+    "price": 265
+  },
+  {
+    "id": 89,
+    "brand": "Augmentin",
+    "company": "GSK Pakistan",
+    "salt": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 480
+  },
+  {
+    "id": 90,
+    "brand": "Calamox",
+    "company": "Bosch Pharmaceuticals",
+    "salt": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 330
+  },
+  {
+    "id": 91,
+    "brand": "Amoxclav",
+    "company": "Sami Pharmaceuticals",
+    "salt": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 288
+  },
+  {
+    "id": 92,
+    "brand": "Co-Amox",
+    "company": "Highnoon Laboratories",
+    "salt": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 252
+  },
+  {
+    "id": 93,
+    "brand": "Clavulin",
+    "company": "Platinum Pharmaceuticals",
+    "salt": "Amoxicillin + Clavulanic Acid",
+    "strength": "625mg",
+    "form": "Tablet",
+    "packSize": 6,
+    "price": 234
+  },
+  {
+    "id": 94,
+    "brand": "Nuberol Forte",
+    "company": "Searle Pakistan",
+    "salt": "Paracetamol + Orphenadrine",
+    "strength": "650mg + 50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 260
+  },
+  {
+    "id": 95,
+    "brand": "Wilgesic Forte",
+    "company": "Wilson's Pharma",
+    "salt": "Paracetamol + Orphenadrine",
+    "strength": "650mg + 50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 190
+  },
+  {
+    "id": 96,
+    "brand": "Orphenadol",
+    "company": "Medipak Limited",
+    "salt": "Paracetamol + Orphenadrine",
+    "strength": "650mg + 50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 160
+  },
+  {
+    "id": 97,
+    "brand": "Musclex Forte",
+    "company": "Brookes Pharma",
+    "salt": "Paracetamol + Orphenadrine",
+    "strength": "650mg + 50mg",
+    "form": "Tablet",
+    "packSize": 20,
+    "price": 144
+  }
+]
